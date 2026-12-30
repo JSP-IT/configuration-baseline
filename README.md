@@ -3,6 +3,7 @@
 [![CI](https://github.com/JSP-IT/configuration-baseline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/configuration-baseline/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline)](https://github.com/JSP-IT/configuration-baseline/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Go 1.26+](https://img.shields.io/badge/Go-1.26%2B-00add8)
 
 `config-baseline` checks a JSON or YAML configuration file against an approved
 baseline and reports which settings are **missing**, **unexpected**, or
