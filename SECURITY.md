@@ -11,7 +11,7 @@ Only the latest release receives fixes.
 
 ## Scope
 
-`configuration-baseline` reads two files named by the user and writes a report
+The tool (`config-baseline`) reads two files named by the user and writes a report
 to standard output. Issues of particular interest:
 
 - a configuration or baseline value appearing in a report or an error message;
